@@ -1,13 +1,19 @@
 {
     "aisle": "Corredor",
+    "depth-mm": "Fondo (mm)",
     "drawer": "drawer",
+    "height-mm": "Alto (mm)",
     "location-desc": "location-desc",
     "location-leyend": "location-leyend",
     "locations": "locations",
+    "negative-measures-not-allowed": "Las medidas de la ubicación no pueden ser negativas",
+    "not-blocked": "No bloqueado",
     "one-field-required": "one-field-required",
     "rack": "rack",
     "shelf": "shelf",
     "validation-code": "validation-code",
     "variant-location": "variant-location",
-    "warehouse-required": "warehouse-required"
+    "volume-m3": "Volumen (m³)",
+    "warehouse-required": "warehouse-required",
+    "width-mm": "Ancho (mm)"
 }

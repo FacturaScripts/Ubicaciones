@@ -1,13 +1,19 @@
 {
     "aisle": "Aisle",
+    "depth-mm": "Depth (mm)",
     "drawer": "Drawer",
+    "height-mm": "Height (mm)",
     "location-desc": "Physical location of the merchandise. You can enter the different values (Aisle\/Rack\/Shelf\/Drawer) separated by space. This will help you filter when selecting the location. <b>IMPORTANT:<\/b> Once a location is selected you must delete all the text to select another.",
     "location-leyend": "Merchandise Location Legend",
     "locations": "Locations",
+    "negative-measures-not-allowed": "The location measurements cannot be negative.",
+    "not-blocked": "Not blocked",
     "one-field-required": "You must report at least one value for the fields",
     "rack": "Rack",
     "shelf": "Shelf",
     "validation-code": "Validation Code",
     "variant-location": "Merchandise Location",
-    "warehouse-required": "You must report a warehouse"
+    "volume-m3": "Volume (m³)",
+    "warehouse-required": "You must report a warehouse",
+    "width-mm": "Width (mm)"
 }

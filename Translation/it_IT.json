@@ -1,13 +1,19 @@
 {
     "aisle": "corsia",
+    "depth-mm": "Fondo (mm)",
     "drawer": "cassetto",
+    "height-mm": "Alto (mm)",
     "location-desc": "descrizione della posizione",
     "location-leyend": "Leggenda della posizione della merce",
     "locations": "posizioni",
+    "negative-measures-not-allowed": "Las medidas de la ubicación no pueden ser negativas",
+    "not-blocked": "No bloqueado",
     "one-field-required": "un campo richiesto",
     "rack": "Armadietto",
     "shelf": "scaffale",
     "validation-code": "codice di validazione",
     "variant-location": "Posizione della merce",
-    "warehouse-required": "È necessario specificare un magazzino"
+    "volume-m3": "Volumen (m³)",
+    "warehouse-required": "È necessario specificare un magazzino",
+    "width-mm": "Ancho (mm)"
 }

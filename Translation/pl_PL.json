@@ -1,13 +1,19 @@
 {
     "aisle": "Aisle",
+    "depth-mm": "Fondo (mm)",
     "drawer": "Pudełko",
+    "height-mm": "Alto (mm)",
     "location-desc": "Fizyczna lokalizacja towaru. Możesz wprowadzić różne wartości (Korytarz\/Szafa\/Półka\/Szuflada) rozdzielone spacją. Pomoże to w filtrowaniu podczas wybierania lokalizacji. <b>WAŻNE:<\/b> Po wybraniu lokalizacji, musisz usunąć cały tekst, aby wybrać inną.",
     "location-leyend": "Legenda położenia towarów",
     "locations": "Lokalizacje",
+    "negative-measures-not-allowed": "Las medidas de la ubicación no pueden ser negativas",
+    "not-blocked": "No bloqueado",
     "one-field-required": "Musisz podać co najmniej jedną wartość dla pól",
     "rack": "Szafka",
     "shelf": "Półka",
     "validation-code": "Kod walidacji",
     "variant-location": "Lokalizacja towaru",
-    "warehouse-required": "Należy wskazać magazyn"
+    "volume-m3": "Volumen (m³)",
+    "warehouse-required": "Należy wskazać magazyn",
+    "width-mm": "Ancho (mm)"
 }

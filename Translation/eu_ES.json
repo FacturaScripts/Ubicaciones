@@ -1,13 +1,19 @@
 {
     "aisle": "Pasilloa",
+    "depth-mm": "Fondo (mm)",
     "drawer": "Kutxa",
+    "height-mm": "Alto (mm)",
     "location-desc": "Merkantziaren kokapen fisikoa. Espazioz bereizitako balio desberdinak (Pasillloa\/Armairua\/Apala\/Kutxa) sar ditzakezu. Horrek kokapena hautatzerakoan iragazten lagunduko dizu. <b> GARRANTZITSUA: <\/b> Kokapen bat aukeratu ondoren, testu guztia ezabatu behar duzu beste bat hautatzeko.",
     "location-leyend": "Merkantziaren kokapenaren legenda",
     "locations": "Kokapenak",
+    "negative-measures-not-allowed": "Las medidas de la ubicación no pueden ser negativas",
+    "not-blocked": "No bloqueado",
     "one-field-required": "Eremuetarako gutxienez balio bat adierazi behar duzu",
     "rack": "Armairua",
     "shelf": "Apala",
     "validation-code": "Balioztatze kodea",
     "variant-location": "Merkantziaren kokapena",
-    "warehouse-required": "Biltegi bat adierazi behar duzu"
+    "volume-m3": "Volumen (m³)",
+    "warehouse-required": "Biltegi bat adierazi behar duzu",
+    "width-mm": "Ancho (mm)"
 }

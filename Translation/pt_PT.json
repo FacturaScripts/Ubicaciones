@@ -1,13 +1,19 @@
 {
     "aisle": "Corredor",
+    "depth-mm": "Fondo (mm)",
     "drawer": "gaveta",
+    "height-mm": "Alto (mm)",
     "location-desc": "Localização física da mercadoria. Pode introduzir os diferentes valores (Corredor\/Armário\/Prateleira\/Gaveta) separados por espaço. Isso ajudará a filtrar na hora de selecionar a localização. <b>IMPORTANTE:<\/b> Uma vez selecionada uma localização, deverá apagar todo o texto para selecionar outra.",
     "location-leyend": "leitura de localização",
     "locations": "locais",
+    "negative-measures-not-allowed": "Las medidas de la ubicación no pueden ser negativas",
+    "not-blocked": "No bloqueado",
     "one-field-required": "É necessário preencher pelo menos um campo",
     "rack": "Armário",
     "shelf": "prateleira",
     "validation-code": "Código de validação",
     "variant-location": "v",
-    "warehouse-required": "Deve informar um armazém"
+    "volume-m3": "Volumen (m³)",
+    "warehouse-required": "Deve informar um armazém",
+    "width-mm": "Ancho (mm)"
 }
