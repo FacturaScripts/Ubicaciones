@@ -23,9 +23,10 @@ use FacturaScripts\Core\Lib\ExtendedController\EditController;
 use FacturaScripts\Core\Tools;
 use FacturaScripts\Core\Where;
 use FacturaScripts\Dinamic\Lib\ExtendedController\BaseView;
+use FacturaScripts\Dinamic\Model\CodeModel;
+use FacturaScripts\Dinamic\Model\Location;
 use FacturaScripts\Dinamic\Model\Producto;
 use FacturaScripts\Dinamic\Model\Variante;
-use FacturaScripts\Plugins\Ubicaciones\Model\Location;
 
 /**
  * Controller to edit a single item from the Location model
@@ -40,7 +41,7 @@ class EditVariantLocation extends EditController
     protected function createViews()
     {
         parent::createViews();
-        $this->setSettings($this->getMainViewName(), 'btnNew', false);
+        $this->setSettings($this->mainTabName(), 'btnNew', false);
     }
 
     /**
@@ -75,7 +76,7 @@ class EditVariantLocation extends EditController
     {
         parent::loadData($viewName, $view);
 
-        if ($viewName === $this->getMainViewName()) {
+        if ($viewName === $this->mainTabName()) {
             $view->disableColumn('code');  // Force disable PK column
             $view->disableColumn('product-code');  // Force disable Link column with product
 
@@ -113,14 +114,12 @@ class EditVariantLocation extends EditController
         $order = [ 'aisle' => 'ASC', 'rack' => 'ASC', 'shelf' => 'ASC', 'drawer' => 'ASC' ];
 
         $results = [];
-        $location = new Location();
-        foreach ($location->all($where, $order) as $row) {
-            $results[] = ['key' => $row->id, 'value' => $row->descriptionComplete()];
+        foreach (Location::all($where, $order, 0, CodeModel::SEARCH_LIMIT) as $row) {
+            $results[] = ['key' => $row->id, 'value' => Tools::fixHtml($row->descriptionComplete())];
         }
 
         if (empty($results)) {
-            $i18n = Tools::lang();
-            $results[] = ['key' => null, 'value' => $i18n->trans('no-data')];
+            $results[] = ['key' => null, 'value' => Tools::trans('no-data')];
         }
 
         return $results;
@@ -191,7 +190,7 @@ class EditVariantLocation extends EditController
     }
 
     /**
-     * Create variant product model and load data
+     * Load the location description, warehouse and storage type into the view
      *
      * @param string $viewName
      */
@@ -207,6 +206,7 @@ class EditVariantLocation extends EditController
             return;
         }
 
+        $this->views[$viewName]->model->codewarehouse = $location->codewarehouse;
         $this->views[$viewName]->model->storagetype = $location->storagetype;
 
         $columnLocation = $this->views[$viewName]->columnForName('location');

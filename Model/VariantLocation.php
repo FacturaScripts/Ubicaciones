@@ -60,7 +60,7 @@ class VariantLocation extends ModelClass
      *
      * @var ?string
      */
-    public ?string $reference;
+    public $reference;
 
     /**
      * This function is called when creating the model table. Returns the SQL

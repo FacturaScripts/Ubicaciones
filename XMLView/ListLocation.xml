@@ -45,6 +45,9 @@
                 <values title="picking">1</values>
             </widget>
         </column>
+        <column name="volume" title="volume-m3" display="right" order="155">
+            <widget type="number" fieldname="volume" decimal="6" />
+        </column>
         <column name="validation-code" display="none" order="160">
             <widget type="text" fieldname="validationcode" />
         </column>

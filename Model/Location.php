@@ -43,21 +43,35 @@ class Location extends ModelClass
      *
      * @var ?string
      */
-    public ?string $aisle;
-
-    /**
-     * Compartment inside the closet band.
-     *
-     * @var ?string
-     */
-    public ?string $drawer;
+    public $aisle;
 
     /**
      * Link to the Warehouse model
      *
      * @var ?string
      */
-    public ?string $codewarehouse;
+    public $codewarehouse;
+
+    /**
+     * Depth in millimeters.
+     *
+     * @var int
+     */
+    public $depth;
+
+    /**
+     * Compartment inside the closet band.
+     *
+     * @var ?string
+     */
+    public $drawer;
+
+    /**
+     * Height in millimeters.
+     *
+     * @var int
+     */
+    public $height;
 
     /**
      * Primary key.
@@ -71,14 +85,14 @@ class Location extends ModelClass
      *
      * @var ?string
      */
-    public ?string $rack;
+    public $rack;
 
     /**
      * Closet band into rack.
      *
      * @var ?string
      */
-    public ?string $shelf;
+    public $shelf;
 
     /**
      * Type of storage.
@@ -94,7 +108,21 @@ class Location extends ModelClass
      *
      * @var ?string
      */
-    public ?string $validationcode;
+    public $validationcode;
+
+    /**
+     * Volume in cubic meters. Calculated when the model is saved.
+     *
+     * @var float
+     */
+    public $volume;
+
+    /**
+     * Width in millimeters.
+     *
+     * @var int
+     */
+    public $width;
 
     /**
      * Reset the values of all model properties.
@@ -112,12 +140,11 @@ class Location extends ModelClass
      */
     public function descriptionComplete(): string
     {
-        $i18n = Tools::lang();
         $description = '';
-        $this->addToDescription($description, $this->aisle, $i18n->trans('aisle'));
-        $this->addToDescription($description, $this->rack, $i18n->trans('rack'));
-        $this->addToDescription($description, $this->shelf, $i18n->trans('shelf'));
-        $this->addToDescription($description, $this->drawer, $i18n->trans('drawer'));
+        $this->addToDescription($description, $this->aisle, Tools::trans('aisle'));
+        $this->addToDescription($description, $this->rack, Tools::trans('rack'));
+        $this->addToDescription($description, $this->shelf, Tools::trans('shelf'));
+        $this->addToDescription($description, $this->drawer, Tools::trans('drawer'));
         return $description;
     }
 
@@ -178,10 +205,21 @@ class Location extends ModelClass
      */
     public function test(): bool
     {
+        $this->aisle = Tools::noHtml($this->aisle);
+        $this->drawer = Tools::noHtml($this->drawer);
+        $this->rack = Tools::noHtml($this->rack);
+        $this->shelf = Tools::noHtml($this->shelf);
+        $this->validationcode = Tools::noHtml($this->validationcode);
+
         if (false === $this->hasValues()) {
             Tools::log()->warning('one-field-required');
             return false;
         }
+
+        if (false === $this->calculateVolume()) {
+            return false;
+        }
+
         return parent::test();
     }
 
@@ -215,6 +253,26 @@ class Location extends ModelClass
         }
 
         $description .= $label . ': ' . $value;
+    }
+
+    /**
+     * Normalize the measures and calculate the volume in cubic meters.
+     *
+     * @return bool False if any measure is negative.
+     */
+    private function calculateVolume(): bool
+    {
+        $this->depth = (int)$this->depth;
+        $this->height = (int)$this->height;
+        $this->width = (int)$this->width;
+
+        if ($this->depth < 0 || $this->height < 0 || $this->width < 0) {
+            Tools::log()->warning('negative-measures-not-allowed');
+            return false;
+        }
+
+        $this->volume = round($this->width * $this->height * $this->depth / 1000000000, 6);
+        return true;
     }
 
     /**

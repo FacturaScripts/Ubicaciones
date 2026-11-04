@@ -89,6 +89,6 @@ class VariantLocation extends JoinModel
      */
     protected function getTables(): array
     {
-        return [];
+        return ['almacenes', 'atributos_valores', 'locations', 'productos', 'variantes', 'variantslocations'];
     }
 }

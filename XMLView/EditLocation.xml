@@ -49,5 +49,19 @@
                 <widget type="text" fieldname="drawer" />
             </column>
         </group>
+        <group name="measures" title="measures" numcolumns="12" icon="fa-solid fa-ruler-combined">
+            <column name="width" title="width-mm" numcolumns="2" order="210">
+                <widget type="number" fieldname="width" decimal="0" min="0" step="1" />
+            </column>
+            <column name="height" title="height-mm" numcolumns="2" order="220">
+                <widget type="number" fieldname="height" decimal="0" min="0" step="1" />
+            </column>
+            <column name="depth" title="depth-mm" numcolumns="2" order="230">
+                <widget type="number" fieldname="depth" decimal="0" min="0" step="1" />
+            </column>
+            <column name="volume" title="volume-m3" numcolumns="2" order="240">
+                <widget type="number" fieldname="volume" decimal="6" readonly="true" />
+            </column>
+        </group>
     </columns>
 </view>

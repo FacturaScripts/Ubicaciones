@@ -52,12 +52,11 @@ class ListProducto
     public function createViewVariantLocations(): Closure
     {
         return function ($viewName = 'ListVariantLocation'): void {
-            $i18n = Tools::lang();
             $this->addView($viewName, 'Join\VariantLocation', 'locations', 'fa-solid fa-search-location')
                 // SETTINGS
-                ->setSettings($viewName, 'btnNew', false)
-                ->setSettings($viewName, 'btnDelete', false)
-                ->setSettings($viewName, 'checkBoxes', false)
+                ->setSettings('btnNew', false)
+                ->setSettings('btnDelete', false)
+                ->setSettings('checkBoxes', false)
                 // SEARCH & ORDER
                 ->addSearchFields(['aisle', 'rack', 'shelf', 'drawer'])
                 ->addOrderBy(['codewarehouse', 'aisle', 'rack', 'shelf', 'drawer'], 'warehouse')
@@ -66,14 +65,14 @@ class ListProducto
                 ->addFilterSelect('warehouse', 'warehouse', 'codewarehouse', CodeModel::all('almacenes', 'codalmacen', 'nombre'))
                 ->addFilterSelect('aisle', 'aisle', 'aisle', CodeModel::all('locations', 'aisle', 'aisle'))
                 ->addFilterSelectWhere('type', [
-                    ['label' => $i18n->trans('type'), 'where' => []],
-                    ['label' => $i18n->trans('storage'), 'where' => [ Where::eq('locations.storagetype', 0)]],
-                    ['label' => $i18n->trans('picking'), 'where' => [Where::eq('locations.storagetype', 1)]],
+                    ['label' => Tools::trans('type'), 'where' => []],
+                    ['label' => Tools::trans('storage'), 'where' => [ Where::eq('locations.storagetype', 0)]],
+                    ['label' => Tools::trans('picking'), 'where' => [Where::eq('locations.storagetype', 1)]],
                 ])
                 ->addFilterSelectWhere('status', [
-                    ['label' => $i18n->trans('status'), 'where' => []],
-                    ['label' => $i18n->trans('not-blocked'), 'where' => [Where::eq('COALESCE(productos.bloqueado, 0)', 0)]],
-                    ['label' => $i18n->trans('blocked'), 'where' => [Where::eq('COALESCE(productos.bloqueado, 0)', 1)]],
+                    ['label' => Tools::trans('status'), 'where' => []],
+                    ['label' => Tools::trans('not-blocked'), 'where' => [Where::eq('COALESCE(productos.bloqueado, false)', false)]],
+                    ['label' => Tools::trans('blocked'), 'where' => [Where::eq('COALESCE(productos.bloqueado, false)', true)]],
                 ])
                 ->addFilterAutocomplete('product', 'product', 'productos.referencia', 'productos', 'referencia', 'descripcion')
                 ->addFilterAutocomplete('reference', 'reference', 'reference', 'Variante', 'referencia', 'referencia');

@@ -52,6 +52,7 @@ class EditProducto
             $this->addListView($viewName, 'Join\VariantLocation', 'locations', 'fa-solid fa-search-location')
                 // Settings
                 ->disableColumn('product')
+                ->setSettings('group', 'warehouse')
                 // Search and order
                 ->addSearchFields(['aisle', 'rack', 'shelf', 'drawer'])
                 ->addOrderBy(['codewarehouse', 'reference'], 'reference', 1)
