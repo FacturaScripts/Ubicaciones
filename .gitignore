@@ -2,7 +2,6 @@
 /cache/
 /Cache/
 /Dinamic/
-/doc/
 /MyFiles/
 /nbproject/
 /node_modules/
@@ -11,6 +10,7 @@
 .DS_Store
 .htaccess
 .vscode
+*.code-workspace
 config.php
 config-mysql.php
 config-postgresql.php
@@ -23,3 +23,12 @@ package-lock.json
 .project
 .settings
 .buildpath
+
+# IA: lo local de Claude Code y de Codex no se versiona; sí sus skills (.agents/skills, con enlace desde .claude/skills)
+/.claude/*
+!/.claude/skills
+/.agents/*
+!/.agents/skills
+/CLAUDE.local.md
+/AGENTS.override.md
+__pycache__/

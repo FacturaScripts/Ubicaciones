@@ -1,0 +1,34 @@
+{
+    "User": {
+        "crear-ubicaciones.md": {
+            "title": "Crear ubicaciones en el almacén",
+            "title_short": "Crear ubicaciones",
+            "ordernum": 100,
+            "icon": "fa-solid fa-location-dot",
+            "color": "info",
+            "keywords": "ubicaciones,almacen,pasillo,armario,estante,cajon",
+            "controllers": "ListAlmacen,EditLocation"
+        },
+        "enlazar-productos-con-ubicaciones.md": {
+            "title": "Enlazar productos con ubicaciones",
+            "title_short": "Enlazar productos",
+            "parent": "crear-ubicaciones.md",
+            "ordernum": 110,
+            "icon": "fa-solid fa-link",
+            "color": "info",
+            "keywords": "ubicaciones,productos,variantes,localizaciones",
+            "controllers": "EditProducto,ListProducto,EditVariantLocation"
+        },
+        "eliminar-asociaciones-de-ubicaciones.md": {
+            "title": "Eliminar asociaciones de ubicaciones",
+            "title_short": "Eliminar asociaciones",
+            "parent": "crear-ubicaciones.md",
+            "ordernum": 120,
+            "icon": "fa-solid fa-trash",
+            "color": "info",
+            "keywords": "ubicaciones,eliminar,asociaciones",
+            "controllers": "EditVariantLocation"
+        }
+    },
+    "Dev": {}
+}
