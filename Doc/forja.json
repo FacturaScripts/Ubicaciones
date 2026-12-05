@@ -3,31 +3,67 @@
         "crear-ubicaciones.md": {
             "title": "Crear ubicaciones en el almacén",
             "title_short": "Crear ubicaciones",
+            "permalink": "crear-ubicaciones-652",
             "ordernum": 100,
             "icon": "fa-solid fa-location-dot",
             "color": "info",
             "keywords": "ubicaciones,almacen,pasillo,armario,estante,cajon",
-            "controllers": "ListAlmacen,EditLocation"
+            "controllers": "ListAlmacen,EditLocation",
+            "idpublication": 801,
+            "assets": {
+                "Assets/crear-ubicaciones/01-lista.png": {
+                    "url": "/MyFiles/2026/12/9546_forja_aenczlemgp_01_lista.png?myft=69b747123aa2332d570e6a3a082813629378ff7bcacbe5cb1e0e9ad7b728a32d",
+                    "sha256": "c1b1a49bc60103204c3b0f02a9259865f25937325dd2fc2069298ccb7c3117de"
+                },
+                "Assets/crear-ubicaciones/02-formulario.png": {
+                    "url": "/MyFiles/2026/12/9547_forja_6bl37grt2m_02_formulario.png?myft=49c18f4415d9a211dc7ee30386e4562b4b8179f538ea724c369ebaa1bcc0c886",
+                    "sha256": "fd3c8f2f7d4f7fab707c7ed228e5ba722f5c27cd2c80f80f16fdd1be3a8b0536"
+                }
+            }
         },
         "enlazar-productos-con-ubicaciones.md": {
             "title": "Enlazar productos con ubicaciones",
             "title_short": "Enlazar productos",
+            "permalink": "enlazar-productos-con-ubicaciones-816",
             "parent": "crear-ubicaciones.md",
             "ordernum": 110,
             "icon": "fa-solid fa-link",
             "color": "info",
             "keywords": "ubicaciones,productos,variantes,localizaciones",
-            "controllers": "EditProducto,ListProducto,EditVariantLocation"
+            "controllers": "EditProducto,ListProducto,EditVariantLocation",
+            "idpublication": 802,
+            "assets": {
+                "Assets/enlazar-productos-con-ubicaciones/01-pestana-del-producto.png": {
+                    "url": "/MyFiles/2026/12/9548_forja_dfmlld20fm_01_pestana_del_producto.png?myft=91f25682c940c72355da70d9c92a849db0970565f2989c79d14b8866838358af",
+                    "sha256": "8cc1cb1696d726a6b059a1b21458d45e373d7741daf99fddaa62eb85721aa3dd"
+                },
+                "Assets/enlazar-productos-con-ubicaciones/02-formulario.png": {
+                    "url": "/MyFiles/2026/12/9549_forja_nfart5dy1u_02_formulario.png?myft=10f4b27fc5bc9f68efccb47500befcb034efbea8027f33bbaa054a7097b1ecd1",
+                    "sha256": "dedcb9facfa2a11c34db7e1c8612d377201b7099102bf55712e67eae1d98b178"
+                },
+                "Assets/enlazar-productos-con-ubicaciones/03-lista-de-productos.png": {
+                    "url": "/MyFiles/2026/12/9550_forja_rdhmvxthde_03_lista_de_productos.png?myft=78e2d4d3a948ceeb615b81959e4af47e9a7e12f7c9847e05d340e2ea31f87d63",
+                    "sha256": "a590ed35f36cfcbbe8db5859b6d73789f9bd593a9b742dd29056c2d007a0d8bc"
+                }
+            }
         },
         "eliminar-asociaciones-de-ubicaciones.md": {
             "title": "Eliminar asociaciones de ubicaciones",
             "title_short": "Eliminar asociaciones",
+            "permalink": "eliminar-asociaciones-de-ubicaciones-740",
             "parent": "crear-ubicaciones.md",
             "ordernum": 120,
             "icon": "fa-solid fa-trash",
             "color": "info",
             "keywords": "ubicaciones,eliminar,asociaciones",
-            "controllers": "EditVariantLocation"
+            "controllers": "EditVariantLocation",
+            "idpublication": 815,
+            "assets": {
+                "Assets/eliminar-asociaciones-de-ubicaciones/01-eliminar.png": {
+                    "url": "/MyFiles/2026/12/9551_forja_cebqpvmtbt_01_eliminar.png?myft=0ca146af01b1dea83d1ede656a45c2021b6dd6247c63786eb88b43e2f54c26a5",
+                    "sha256": "e8067337a9371e2654e414e2073fd9a9357ea2a11a251907dffb31fcfd4207ca"
+                }
+            }
         }
     },
     "Dev": {}
