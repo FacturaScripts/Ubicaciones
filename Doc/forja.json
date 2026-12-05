@@ -1,0 +1,30 @@
+{
+    "User": {
+        "crear-ubicaciones-652.md": {
+            "title": "Crear ubicaciones en el almacén",
+            "title_short": "Crear ubicaciones en el almacén",
+            "permalink": "crear-ubicaciones-652",
+            "ordernum": 100,
+            "keywords": "ubicaciones, almacén, ubicaciones almacén, picking, almacenar, código validación, FacturaScripts",
+            "visibility": true,
+            "idpublication": 801
+        },
+        "enlazar-productos-con-ubicaciones-816.md": {
+            "title": "Enlazar productos con ubicaciones",
+            "title_short": "Enlazar productos con ubicaciones",
+            "permalink": "enlazar-productos-con-ubicaciones-816",
+            "ordernum": 110,
+            "visibility": true,
+            "idpublication": 802
+        },
+        "eliminar-asociaciones-de-ubicaciones-740.md": {
+            "title": "Eliminar asociaciones de ubicaciones",
+            "title_short": "Eliminar asociaciones de ubicaciones",
+            "permalink": "eliminar-asociaciones-de-ubicaciones-740",
+            "ordernum": 120,
+            "visibility": true,
+            "idpublication": 815
+        }
+    },
+    "Dev": {}
+}
