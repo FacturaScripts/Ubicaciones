@@ -1,5 +1,3 @@
-# Crear ubicaciones en el almacén
-
 Las ubicaciones indican dónde se guarda la mercancía dentro de un almacén: pasillo, armario, estante y cajón. Una vez creadas, se pueden enlazar con las variantes de los productos para saber dónde está cada una.
 
 ## 📍 Dónde encontrarlo

@@ -1,5 +1,3 @@
-# Eliminar asociaciones de ubicaciones
-
 Eliminar una asociación solo deshace el enlace entre la variante y la ubicación: el producto y la ubicación siguen existiendo.
 
 ## 🗑️ Desde el formulario

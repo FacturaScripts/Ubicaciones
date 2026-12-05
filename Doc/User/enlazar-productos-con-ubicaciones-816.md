@@ -1,5 +1,3 @@
-# Enlazar productos con ubicaciones
-
 Para saber dónde se guarda cada producto, se enlazan sus variantes con las [ubicaciones del almacén](https://facturascripts.com/publicaciones/crear-ubicaciones-652). Una variante puede estar en varias ubicaciones y una ubicación puede tener varias variantes.
 
 ## 📍 Dónde encontrarlo
