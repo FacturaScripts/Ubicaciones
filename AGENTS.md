@@ -1,4 +1,4 @@
-Plugin **Ubicaciones** para FacturaScripts: define ubicaciones dentro de cada almacén (pasillo, armario, estante y cajón) y las asocia a las variantes de producto para saber dónde está cada una.
+Plugin **Ubicaciones** para FacturaScripts: Sistema de localización de productos en almacenes. Facilita el conocimiento y control de sus ubicaciones.
 
 Antes de tocar nada lee [`Doc/Context/README.md`](Doc/Context/README.md): es el índice del contexto (temas y
 decisiones) y dice qué archivo abrir para cada tema; no hace falta leerlo todo.

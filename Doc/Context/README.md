@@ -9,9 +9,13 @@ en el mismo trabajo que cambia el código.
 
 ## Temas
 
-Todavía no hay temas. Añade cada uno como `NN-tema.md` (cómo es hoy esa parte y por qué) y enlázalo aquí.
+- [`01-arquitectura.md`](01-arquitectura.md): piezas del plugin, qué extiende del core y dependencias.
+- [`02-modelo-de-datos.md`](02-modelo-de-datos.md): tablas `locations` y `variantslocations`, restricciones y vista de unión.
+- [`03-flujos.md`](03-flujos.md): crear ubicaciones, asignarlas a variantes, autocompletado y consulta desde productos.
+- [`04-evolucion.md`](04-evolucion.md): etapas del código según el historial.
 
 ## Decisiones
 
-Todavía no hay decisiones. Añade cada una como `Decisiones/NNNN-titulo.md` (contexto, alternativas, decisión, fecha y
-quién la aprobó) y enlázala aquí.
+- [`0001-almacen-opcional-en-la-ubicacion.md`](Decisiones/0001-almacen-opcional-en-la-ubicacion.md): por qué la ubicación no exige almacén.
+- [`0002-asignaciones-en-cascada.md`](Decisiones/0002-asignaciones-en-cascada.md): claves ajenas de las asignaciones en cascada.
+- [`0003-volumen-calculado-en-test.md`](Decisiones/0003-volumen-calculado-en-test.md): medidas en mm y volumen calculado al guardar.
